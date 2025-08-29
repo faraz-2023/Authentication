@@ -1,0 +1,77 @@
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+    }
+    .container {
+      width: 350px;
+      height: 500px;
+      background:linear-gradient(135deg, #6a11cb, #2574fcf8);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.547);
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 30px;
+      margin-top: 20px;
+      color: #f3f0f0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-weight: bold
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #010f26;
+      color: white;
+      border:none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 18px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #130449;
+    }
+    .toggle-text {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #eeecec;
+    }
+    .toggle-btn {
+      width: 100%;
+      padding: 12px;
+      background: #010f26;
+      color: white;
+      border:none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 18px;
+      transition: 0.3s;
+    }
+    .hidden {
+      display: none;
+    }
+    .message {
+      margin-top: 15px;
+      font-size: 14px;
+      color: rgb(2, 27, 2);
+      font-weight: bold;
+    }
